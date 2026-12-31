@@ -1,0 +1,1 @@
+Audits SQLite backup sequence headroom against thresholds loaded from a comment-filtered TOML config table and returns grouped summary counts.
